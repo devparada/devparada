@@ -19,7 +19,7 @@ jobs:
         run: mkdir -p profile
 
       - name: Generar tarjeta de estadísticas (Stats)
-        uses: readme-tools/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           # Opciones: iconos activados, tema radical, sin borde y con icono de github en el rango
@@ -28,7 +28,7 @@ jobs:
           token: ${{ secrets.STATS_TOKEN }}
 
       - name: Generar tarjeta de lenguajes (Top Langs)
-        uses: readme-tools/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
           # Opciones: diseño compacto, tema radical, 8 lenguajes y sin borde
